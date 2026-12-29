@@ -6,7 +6,7 @@ import ParticleField from '../components/ParticleField';
 import Testimonials from '../components/Testimonials';
 import { homePageSchema } from '../utils/seo';
 import { useLeadModal } from '../context/LeadModalContext';
-import { PHONE_DISPLAY, PHONE_TEL, WHATSAPP_URL, SERVE_TIMEZONES, CURRENCIES_SUPPORTED, CLIENT_LOCATIONS } from '../utils/siteConfig';
+import { PHONE_DISPLAY, PHONE_TEL, WHATSAPP_URL } from '../utils/siteConfig';
 import './HomePage.css';
 
 const fadeUp: Variants = {
