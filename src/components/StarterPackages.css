@@ -1,0 +1,205 @@
+.packages-section {
+  padding: var(--sp-24) 0;
+  position: relative;
+}
+
+.packages-header {
+  max-width: 680px;
+  margin: 0 auto var(--sp-12);
+  text-align: center;
+}
+
+.packages-heading {
+  font-family: var(--font-display);
+  font-size: var(--text-4xl);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: var(--sp-4);
+  color: var(--color-text);
+}
+
+.packages-sub {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-text-3);
+  line-height: 1.65;
+}
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-6);
+  align-items: stretch;
+}
+
+.package-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--gradient-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--r-2xl);
+  padding: var(--sp-8);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--t-base) var(--ease-out), border-color var(--t-base) var(--ease-out), box-shadow var(--t-base) var(--ease-out);
+}
+
+.package-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-border-accent);
+  box-shadow: var(--shadow-hover);
+}
+
+.package-card-featured {
+  border-color: rgba(186, 255, 41, 0.45);
+  box-shadow: 0 8px 36px rgba(186, 255, 41, 0.08);
+}
+
+.package-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-5);
+}
+
+.package-tag {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-indigo-light);
+  background: rgba(91, 78, 255, 0.14);
+  border: 1px solid rgba(91, 78, 255, 0.35);
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--r-full);
+}
+
+.package-tag-featured {
+  color: var(--color-text-inv);
+  background: var(--color-lime);
+  border-color: var(--color-lime);
+  font-weight: 700;
+}
+
+.package-timeline {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-3);
+  white-space: nowrap;
+}
+
+.package-title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.3;
+  margin-bottom: var(--sp-3);
+}
+
+.package-price {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  color: var(--color-lime);
+  margin-bottom: var(--sp-3);
+}
+
+.package-best-for {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-text-3);
+  line-height: 1.5;
+  margin-bottom: var(--sp-6);
+}
+
+.package-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-8);
+  flex: 1;
+}
+
+.package-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-text-2);
+  line-height: 1.45;
+}
+
+.package-check {
+  color: var(--color-lime);
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.package-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.package-btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.package-quote-link,
+.packages-audit-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  color: var(--color-text-3);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  transition: color var(--t-fast) var(--ease-out);
+}
+
+.package-quote-link:hover,
+.packages-audit-link:hover {
+  color: var(--color-lime);
+}
+
+.packages-footnote {
+  margin-top: var(--sp-8);
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-text-3);
+  line-height: 1.6;
+}
+
+.packages-audit-link {
+  font-size: var(--text-sm);
+  color: var(--color-lime);
+  font-weight: 500;
+}
+
+@media (max-width: 960px) {
+  .packages-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .packages-section {
+    padding: var(--sp-16) 0;
+  }
+
+  .package-card {
+    padding: var(--sp-6);
+  }
+}

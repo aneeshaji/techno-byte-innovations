@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import ParticleField from '../components/ParticleField';
 import Testimonials from '../components/Testimonials';
+import StarterPackages from '../components/StarterPackages';
 import { homePageSchema } from '../utils/seo';
 import { useLeadModal } from '../context/LeadModalContext';
 import { PHONE_DISPLAY, PHONE_TEL, WHATSAPP_URL } from '../utils/siteConfig';
@@ -848,6 +849,9 @@ const HomePage = () => {
           </div>
         </div>
       </section>
+
+      {/* ── Starter Packages ── */}
+      <StarterPackages />
 
       {/* ── Testimonials ── */}
       <Testimonials />
