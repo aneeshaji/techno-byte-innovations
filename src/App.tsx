@@ -17,6 +17,7 @@ const PrivacyPolicyPage = lazy(() => import('./pages/PrivacyPolicyPage'));
 const TermsOfServicePage = lazy(() => import('./pages/TermsOfServicePage'));
 import { LeadModalProvider } from './context/LeadModalContext';
 import LeadModal from './components/LeadModal';
+import GlobalLeadCTA from './components/GlobalLeadCTA';
 import './App.css';
 
 function AnimatedRoutes() {
@@ -53,6 +54,7 @@ function App() {
           <main>
             <AnimatedRoutes />
           </main>
+          <GlobalLeadCTA />
           <Footer />
         </div>
       </LeadModalProvider>

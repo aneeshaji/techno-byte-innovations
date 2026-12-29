@@ -1,5 +1,5 @@
-# Protect configuration and logs from direct public browser download
-<FilesMatch "^(mail_config\.php|mail_debug\.log)$">
+# Protect configuration, lead vault, and logs from direct public browser download
+<FilesMatch "^(mail_config\.php|mail_debug\.log|leads_vault\.json|\.ht.*)$">
     <IfModule mod_authz_core.c>
         Require all denied
     </IfModule>

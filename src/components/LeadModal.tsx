@@ -321,6 +321,10 @@ const LeadModal = () => {
                     <span className="trust-check">✓</span>
                     <span>Direct Call: <a href={PHONE_TEL}>{PHONE_DISPLAY}</a></span>
                   </div>
+                  <div className="trust-item international-badge">
+                    <span className="trust-check">(G)</span>
+                    <span>Global reach across 5+ time zones</span>
+                  </div>
                 </div>
               </form>
             )}

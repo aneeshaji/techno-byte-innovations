@@ -22,3 +22,9 @@ export const ADDRESS_LOCALITY = 'Thiruvananthapuram';
 export const ADDRESS_REGION = 'Kerala';
 export const ADDRESS_COUNTRY = 'IN';
 export const AREA_SERVED = 'IN';
+
+// International reach configuration
+export const INTERNATIONAL_SERVE = true;
+export const SERVE_TIMEZONES = ['UTC-5', 'UTC', 'UTC+1', 'UTC+5:30', 'UTC+8', 'UTC+10'];
+export const CURRENCIES_SUPPORTED = ['USD', 'EUR', 'GBP', 'INR'];
+export const CLIENT_LOCATIONS = ['North America', 'Europe', 'Middle East', 'Australia', 'Asia'];

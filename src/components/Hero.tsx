@@ -22,6 +22,11 @@ const Hero = () => {
                         From web and mobile applications to AI-powered systems, we turn your vision into reality.
                     </p>
 
+                    {/* Global lead capture tagline */}
+                    <p className="hero-global-tagline animate-fadeInUp">
+                        Serving clients across 5+ time zones · Fixed-price guarantees · 100% Code & IP ownership
+                    </p>
+
                     <div className="hero-cta animate-fadeInUp">
                         <button
                             className="btn btn-primary btn-lg"
